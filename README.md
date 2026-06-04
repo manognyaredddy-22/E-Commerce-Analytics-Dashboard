@@ -1,4 +1,4 @@
-# 🚀 Modern.Shop — Premium eCommerce Analytics Dashboard
+# E-Commerce Analytics Dashboard
 
 A high-performance React application that bridges the gap between static big data and a dynamic shopping experience. This project processes a dataset of **9,994 retail transactions** from a CSV and merges it with a live user shopping flow.
 
@@ -7,24 +7,24 @@ A high-performance React application that bridges the gap between static big dat
 ![Lucide](https://img.shields.io/badge/Lucide_Icons-61DAFB?style=for-the-badge&logo=lucide&logoColor=white)
 ![Recharts](https://img.shields.io/badge/Recharts-222222?style=for-the-badge&logo=recharts&logoColor=61DAFB)
 
-## ✨ Core Features
+##  Core Features
 
-### 🛒 Dynamic Storefront
+###  Dynamic Storefront
 - **CSV Data Engine:** Parses `superstore.csv` on the fly using **PapaParse**.
 - **Live Search & Filtering:** Instant filtering by product name and category.
 - **Dynamic Product Detail:** Unique pages for all 9,994 items with specific image generation.
 
-### 📊 Real-Time Analytics
+### Real-Time Analytics
 - **Merged Data Streams:** The dashboard combines historical CSV data with the user's current session orders.
 - **Interactive Visualization:** Responsive bar charts (Recharts) that update immediately upon checkout.
 - **Revenue Tracking:** Live tracking of Total Sales, Profit Margins, and Order Count.
 
-### 💳 Complete Checkout Flow
+### Complete Checkout Flow
 - **Cart Management:** Persistent shopping cart with quantity controls and total calculations.
 - **Secure Checkout:** Multi-step form with address validation and payment method selection (Card, UPI, COD).
 - **Persistent History:** Uses **LocalStorage** to save "Alex Rivera's" order history across browser refreshes.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Frontend:** React (Vite)
 - **Styling:** Tailwind CSS
@@ -34,7 +34,7 @@ A high-performance React application that bridges the gap between static big dat
 - **Routing:** React Router v6
 - **State Management:** Context API (User, Cart, and History)
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 src/
